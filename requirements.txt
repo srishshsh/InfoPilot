@@ -1,0 +1,7 @@
+# Suggested dependencies for a fresh Python 3.11 environment; not a tested lockfile.
+streamlit==1.50.0
+pandas==2.3.3
+numpy==2.0.2
+pypdf==6.21.4
+scikit-learn==1.6.1
+sentence-transformers>=3.0,<6.0

@@ -1,0 +1,44 @@
+
+# Virtual environments
+infopilot_env/
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# API credentials
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Private documents and evaluation data
+documents/
+evaluation/
+*.pdf
+
+# macOS files
+.DS_Store
+
+# Virtual environments
+infopilot_env/
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# API credentials
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Private documents and evaluation data
+documents/
+evaluation/
+*.pdf
+
+# macOS files
+.DS_Store
