@@ -1,8 +1,6 @@
-# InfoPilot
-
 **Multilingual, evidence-grounded PDF question answering | Research prototype**
 
-InfoPilot is a personal learning project developed while studying Cognitive Science. It explores how retrieval choices affect the reliability of retrieval-augmented generation (RAG), and how explanations can be adapted to a reader's preferred level of detail.
+InfoPilot is a personal learning project. It explores how retrieval choices affect the reliability of retrieval-augmented generation (RAG), and how explanations can be adapted to a reader's preferred level of detail.
 
 ## Features
 
@@ -63,7 +61,7 @@ Observed failure modes include bibliographies outranking definitions, a list spl
 
 ## Second development pilot (15 December 2026)
 
-Eight questions across two PDFs tested factual, numerical, methodological, cross-document and unanswerable inputs. The provisional final-response partial-credit score was **10/16 (62.5%)** using a 0/1/2 rubric. Four of eight items received full credit (three correct answers and one appropriate abstention), two partial credit, and two no credit. Eight of nine API attempts succeeded (one HTTP 503 followed by a successful retry). These are descriptive pilot results, not a validated accuracy benchmark. See [evaluation notes and scoring protocol](EVALUATION.md) for item-level scores. Independent evaluation and live deployment remain pending.
+Eight questions across two PDFs tested factual, numerical, methodological, cross-document and unanswerable inputs. The provisional final-response partial-credit score was **10/16 (62.5%)** using a 0/1/2 rubric. Four of eight items received full credit (three correct answers and one appropriate abstention), two partial credit, and two no credit. Eight of nine API attempts succeeded (one HTTP 503 (occured mainly because of a type error; followed by a successful retry). These are descriptive pilot results, not a validated accuracy benchmark. See [evaluation notes and scoring protocol](EVALUATION.md) for item-level scores. Independent evaluation and live deployment remain pending.
 
 ## Limitations and future work
 
@@ -76,5 +74,4 @@ Eight questions across two PDFs tested factual, numerical, methodological, cross
 Future research: evaluate robustness to meaning-preserving paraphrases, acronyms and language changes; compare retrieval configurations on a held-out, manually verified gold standard; distinguish retrieval failure, generation failure and appropriate abstention.
 
 ## Development disclosure
-
-ChatGPT provided substantial assistance with code generation, architecture, debugging and evaluation design. The student configured the environment, implemented and ran the scripts, tested the application, supplied experimental outputs and observed limitations. This is a learning prototype, not a claim of independently authored code or completed scientific validation.
+This is a learning prototype, not a claim of independently authored code or completed scientific validation.
