@@ -106,7 +106,18 @@ def search(question, df, index, document_ids, top_k=3):
 st.title("📚 InfoPilot")
 st.write("Upload multiple PDFs and ask questions about one or all documents.")
 st.sidebar.header("Settings")
-api_key = st.sidebar.text_input("Gemini API key", type="password")
+mode = st.sidebar.radio(
+    "Choose how to use InfoPilot",
+    ["Demo mode (5 questions)", "Use my own API key"]
+)
+
+if mode == "Demo mode (5 questions)":
+    api_key = st.secrets["GEMINI_API_KEY"]
+else:
+    api_key = st.sidebar.text_input(
+        "Your Gemini API key",
+        type="password"
+    )
 explanation_level = st.sidebar.selectbox(
     "Choose your explanation level",
     ["Explain like I'm 10", "Beginner", "University student", "Expert / researcher"],
